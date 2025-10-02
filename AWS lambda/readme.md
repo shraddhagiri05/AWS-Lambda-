@@ -56,7 +56,7 @@ Lambda function where the Python code will run in a serverless environment.
 
   ![](./img/trigger.png)
 
-  ## 4.  Configure Permission (IAm Role)
+  ## 4.  Configure Permission (IAM Role)
 
 . Ensure the Lambda execution role has access to Amazon S3
 
